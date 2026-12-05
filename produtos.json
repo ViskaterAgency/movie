@@ -1,0 +1,68 @@
+[
+  {
+    "id": "bike-urban",
+    "nome": "Bike Elétrica Urban",
+    "cat": "bike",
+    "tag": "Mais vendida",
+    "vel": "25 km/h",
+    "aut": "40 km",
+    "motor": "350 W",
+    "preco": "Consulte",
+    "img": "pecas/produtos/bike-urban.png"
+  },
+  {
+    "id": "bike-aro26",
+    "nome": "Bike Elétrica Aro 26",
+    "cat": "bike",
+    "tag": "Conforto",
+    "vel": "25 km/h",
+    "aut": "50 km",
+    "motor": "500 W",
+    "preco": "Consulte",
+    "img": "pecas/produtos/bike-aro26.png"
+  },
+  {
+    "id": "scooter-city",
+    "nome": "Scooter Elétrica City",
+    "cat": "scooter",
+    "tag": "Destaque",
+    "vel": "32 km/h",
+    "aut": "50 km",
+    "motor": "1000 W",
+    "preco": "Consulte",
+    "img": "pecas/produtos/scooter-city.png"
+  },
+  {
+    "id": "scooter-max",
+    "nome": "Scooter Elétrica Max",
+    "cat": "scooter",
+    "tag": "Para trabalho",
+    "vel": "32 km/h",
+    "aut": "70 km",
+    "motor": "1000 W",
+    "preco": "Consulte",
+    "img": "pecas/produtos/scooter-max.png"
+  },
+  {
+    "id": "patinete-go",
+    "nome": "Patinete Elétrico Go",
+    "cat": "patinete",
+    "tag": "Dobrável",
+    "vel": "25 km/h",
+    "aut": "25 km",
+    "motor": "350 W",
+    "preco": "Consulte",
+    "img": "pecas/produtos/patinete-go.png"
+  },
+  {
+    "id": "patinete-pro",
+    "nome": "Patinete Elétrico Pro",
+    "cat": "patinete",
+    "tag": "Potente",
+    "vel": "30 km/h",
+    "aut": "40 km",
+    "motor": "500 W",
+    "preco": "Consulte",
+    "img": "pecas/produtos/patinete-pro.png"
+  }
+]
