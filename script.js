@@ -45,6 +45,15 @@ $$(".photo img").forEach((img) => {
   if (img.complete && img.naturalWidth === 0) kill(); else img.addEventListener("error", kill);
 });
 
+// ---- Pixel da Meta: todo clique que abre o WhatsApp conta como "Contato" ----
+document.addEventListener("click", (e) => {
+  const a = e.target.closest('a[href*="wa.me"]');
+  if (!a || typeof window.fbq !== "function") return;
+  const card = a.closest(".prod");
+  const onde = card ? card.querySelector("h3")?.textContent : (a.classList.contains("wa-float") ? "Botão flutuante" : a.textContent.trim());
+  window.fbq("track", "Contact", { content_name: (onde || "WhatsApp").slice(0, 80) });
+});
+
 // ---- links de WhatsApp ----
 $$("[data-wa]").forEach((a) => {
   a.href = waLink(a.dataset.wa);
