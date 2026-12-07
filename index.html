@@ -1,0 +1,427 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Movi-e do Brasil · Bikes, scooters e patinetes elétricos em Vitória da Conquista</title>
+  <meta name="description" content="Loja de mobilidade elétrica em Vitória da Conquista-BA. Bikes, scooters e patinetes elétricos com test drive, assistência e atendimento na cidade.">
+  <meta name="theme-color" content="#050607">
+  <meta property="og:title" content="Movi-e do Brasil · Mobilidade elétrica em Vitória da Conquista">
+  <meta property="og:description" content="Bikes, scooters e patinetes elétricos. Venha testar na loja: Av. Régis Pachêco, 609, Centro.">
+  <meta property="og:image" content="pecas/loja-fachada.jpg">
+  <link rel="icon" href="pecas/logo.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Unbounded:wght@400;600;800&family=Space+Grotesk:wght@400;500;700&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <div class="progress" aria-hidden="true"><span></span></div>
+  <div class="cursor-glow" aria-hidden="true"></div>
+
+  <!-- ============ NAV ============ -->
+  <header class="nav" id="nav">
+    <a href="#inicio" class="brand" aria-label="Movi-e do Brasil, início">
+      <span class="brand-mark" data-logo></span>
+      <span class="brand-name"><span>MOVI<b>-E</b></span><small>do Brasil</small></span>
+    </a>
+    <nav class="nav-links" id="navLinks">
+      <a href="#loja">A loja</a>
+      <a href="#produtos">Produtos</a>
+      <a href="#economia">Economia</a>
+      <a href="#clientes">Clientes</a>
+      <a href="#duvidas">Dúvidas</a>
+      <a href="#visite">Visite</a>
+    </nav>
+    <a class="btn btn-sm btn-lime magnetic" data-wa="Olá! Vim pelo site e quero saber mais sobre os elétricos." href="#">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><use href="#i-wa"/></svg> WhatsApp
+    </a>
+    <button class="burger" id="burger" aria-label="Abrir menu" aria-expanded="false"><span></span><span></span></button>
+  </header>
+
+  <main>
+
+    <!-- ============ HERO ============ -->
+    <section class="hero" id="inicio">
+      <canvas class="hero-canvas" id="heroCanvas" aria-hidden="true"></canvas>
+      <div class="hero-grid" aria-hidden="true"></div>
+
+      <div class="hero-inner">
+        <div class="hero-copy">
+          <p class="eyebrow" data-reveal><span class="dot"></span> Vitória da Conquista · BA</p>
+          <h1 class="hero-title">
+            <span class="line" data-reveal style="--d:.05s">O futuro</span>
+            <span class="line" data-reveal style="--d:.15s">anda <em class="glitch" data-text="elétrico">elétrico</em></span>
+            <span class="line" data-reveal style="--d:.25s">em Conquista.</span>
+          </h1>
+          <p class="hero-sub" data-reveal style="--d:.35s">
+            Bikes, scooters e patinetes elétricos para você fugir do trânsito,
+            esquecer a gasolina e chegar onde quiser. <strong>Teste na loja antes de comprar.</strong>
+          </p>
+          <div class="hero-ctas" data-reveal style="--d:.45s">
+            <a href="#produtos" class="btn btn-lime magnetic">Ver modelos <span class="arrow">→</span></a>
+            <a href="#" class="btn btn-ghost magnetic" data-wa="Olá! Quero agendar um test drive na Movi-e.">Agendar test drive</a>
+          </div>
+          <ul class="hero-stats" data-reveal style="--d:.55s">
+            <li><b data-count="0">0</b><span>litros de gasolina</span></li>
+            <li><b>3</b><span>categorias de veículos</span></li>
+            <li><b>100%</b><span>atendimento local</span></li>
+          </ul>
+        </div>
+
+        <div class="hero-visual" data-reveal="scale" style="--d:.2s">
+          <div class="orbit orbit-1"><i></i></div>
+          <div class="orbit orbit-2"><i></i></div>
+          <div class="orbit orbit-3"><i></i></div>
+          <div class="hero-core">
+            <svg class="vehicle vehicle-hero" viewBox="0 0 240 160" aria-hidden="true"><use href="#v-scooter"/></svg>
+          </div>
+          <div class="hud hud-a"><span>MOTOR</span><b>ELÉTRICO</b></div>
+          <div class="hud hud-b"><span>EMISSÃO</span><b>ZERO</b></div>
+          <div class="hud hud-c"><span>BATERIA</span><b class="batt"><i></i></b></div>
+        </div>
+      </div>
+
+      <a href="#loja" class="scroll-hint" aria-label="Rolar para baixo"><span></span></a>
+    </section>
+
+    <!-- ============ TICKER ============ -->
+    <div class="ticker" aria-hidden="true">
+      <div class="ticker-track">
+        <span>BIKES ELÉTRICAS</span><i>⚡</i><span>SCOOTERS</span><i>⚡</i><span>PATINETES</span><i>⚡</i><span>TEST DRIVE NA LOJA</span><i>⚡</i><span>ASSISTÊNCIA EM CONQUISTA</span><i>⚡</i>
+        <span>BIKES ELÉTRICAS</span><i>⚡</i><span>SCOOTERS</span><i>⚡</i><span>PATINETES</span><i>⚡</i><span>TEST DRIVE NA LOJA</span><i>⚡</i><span>ASSISTÊNCIA EM CONQUISTA</span><i>⚡</i>
+      </div>
+    </div>
+
+    <!-- ============ A LOJA ============ -->
+    <section class="section about" id="loja">
+      <div class="container about-grid">
+        <div class="about-media" data-reveal="left">
+          <figure class="photo photo-tall" data-label="Foto da fachada da loja">
+            <img src="pecas/loja-fachada.jpg" alt="Fachada da loja Movi-e do Brasil em Vitória da Conquista" loading="lazy">
+          </figure>
+          <figure class="photo photo-float" data-label="Foto do interior / vitrine">
+            <img src="pecas/loja-interior.jpg" alt="Interior da loja com bikes e scooters elétricos" loading="lazy">
+          </figure>
+          <div class="badge-spin" aria-hidden="true">
+            <svg viewBox="0 0 120 120"><defs><path id="circ" d="M60,60 m-46,0 a46,46 0 1,1 92,0 a46,46 0 1,1 -92,0"/></defs>
+              <text><textPath href="#circ">VENHA PARA O FUTURO · VENHA PARA O FUTURO · </textPath></text></svg>
+            <span>⚡</span>
+          </div>
+        </div>
+
+        <div class="about-copy">
+          <p class="kicker" data-reveal>// A loja</p>
+          <h2 class="h2" data-reveal style="--d:.1s">Mobilidade elétrica de verdade, <span class="hl">aqui no Centro</span>.</h2>
+          <p class="lead" data-reveal style="--d:.2s">
+            A Movi-e do Brasil nasceu para trazer a Vitória da Conquista um jeito mais leve,
+            econômico e inteligente de se mover. Aqui você vê de perto, experimenta, tira as dúvidas
+            com quem entende e sai rodando.
+          </p>
+
+          <div class="perks">
+            <article class="perk" data-reveal style="--d:.1s">
+              <div class="perk-ico"><svg viewBox="0 0 24 24"><use href="#i-key"/></svg></div>
+              <h3>Test drive</h3><p>Sinta a aceleração antes de decidir. Sem compromisso.</p>
+            </article>
+            <article class="perk" data-reveal style="--d:.18s">
+              <div class="perk-ico"><svg viewBox="0 0 24 24"><use href="#i-tool"/></svg></div>
+              <h3>Suporte na cidade</h3><p>Loja física em Conquista, com gente de verdade para te atender.</p>
+            </article>
+            <article class="perk" data-reveal style="--d:.26s">
+              <div class="perk-ico"><svg viewBox="0 0 24 24"><use href="#i-card"/></svg></div>
+              <h3>Facilidade</h3><p>Condições de pagamento que cabem no seu bolso. Consulte.</p>
+            </article>
+            <article class="perk" data-reveal style="--d:.34s">
+              <div class="perk-ico"><svg viewBox="0 0 24 24"><use href="#i-shield"/></svg></div>
+              <h3>Orientação legal</h3><p>Te explicamos o que cada modelo exige: CNH, placa ou nada disso.</p>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ CATEGORIAS ============ -->
+    <section class="section cats" id="categorias">
+      <div class="container">
+        <header class="sec-head">
+          <p class="kicker" data-reveal>// Escolha o seu</p>
+          <h2 class="h2" data-reveal style="--d:.1s">Três jeitos de <span class="hl">se mover</span>.</h2>
+        </header>
+        <div class="cat-grid">
+          <a href="#produtos" class="cat tilt" data-filter-link="bike" data-reveal style="--d:.05s">
+            <span class="cat-num">01</span>
+            <svg class="vehicle" viewBox="0 0 240 160" aria-hidden="true"><use href="#v-bike"/></svg>
+            <h3>Bikes elétricas</h3>
+            <p>Pedale com assistência e chegue sem suor. Ideal para o dia a dia e para passear.</p>
+            <span class="cat-go">Ver bikes →</span>
+          </a>
+          <a href="#produtos" class="cat tilt" data-filter-link="scooter" data-reveal style="--d:.15s">
+            <span class="cat-num">02</span>
+            <svg class="vehicle" viewBox="0 0 240 160" aria-hidden="true"><use href="#v-scooter"/></svg>
+            <h3>Scooters</h3>
+            <p>Conforto de moto, custo de bicicleta. Para trabalhar, estudar e entregar.</p>
+            <span class="cat-go">Ver scooters →</span>
+          </a>
+          <a href="#produtos" class="cat tilt" data-filter-link="patinete" data-reveal style="--d:.25s">
+            <span class="cat-num">03</span>
+            <svg class="vehicle" viewBox="0 0 240 160" aria-hidden="true"><use href="#v-kick"/></svg>
+            <h3>Patinetes</h3>
+            <p>Leve, dobrável e prático. Perfeito para trajetos curtos e para levar junto.</p>
+            <span class="cat-go">Ver patinetes →</span>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ PRODUTOS ============ -->
+    <section class="section products" id="produtos">
+      <div class="container">
+        <header class="sec-head sec-head-row">
+          <div>
+            <p class="kicker" data-reveal>// Destaques do catálogo</p>
+            <h2 class="h2" data-reveal style="--d:.1s">Disponíveis <span class="hl">agora</span> na loja.</h2>
+          </div>
+          <div class="filters" role="tablist" data-reveal style="--d:.2s">
+            <button class="chip is-on" data-filter="all" role="tab" aria-selected="true">Todos</button>
+            <button class="chip" data-filter="bike" role="tab" aria-selected="false">Bikes</button>
+            <button class="chip" data-filter="scooter" role="tab" aria-selected="false">Scooters</button>
+            <button class="chip" data-filter="patinete" role="tab" aria-selected="false">Patinetes</button>
+          </div>
+        </header>
+
+        <div class="prod-grid" id="prodGrid"><!-- preenchido pelo script.js (lista PRODUTOS) --></div>
+
+        <p class="note" data-reveal>Fotos, especificações e condições podem variar. Confirme disponibilidade pelo WhatsApp.</p>
+      </div>
+    </section>
+
+    <!-- ============ ECONOMIA ============ -->
+    <section class="section eco" id="economia">
+      <div class="container eco-grid">
+        <div class="eco-copy">
+          <p class="kicker" data-reveal>// Faça a conta</p>
+          <h2 class="h2" data-reveal style="--d:.1s">Quanto você <span class="hl">deixaria de gastar</span>?</h2>
+          <p class="lead" data-reveal style="--d:.2s">
+            Mova os controles e veja uma estimativa de economia trocando ônibus, aplicativo ou gasolina
+            por um veículo elétrico.
+          </p>
+
+          <div class="calc" data-reveal style="--d:.3s">
+            <label class="range">
+              <span>Gasto mensal atual com transporte <b id="vGasto">R$ 300</b></span>
+              <input type="range" id="inGasto" min="50" max="1200" step="10" value="300">
+            </label>
+            <label class="range">
+              <span>Quilômetros por dia <b id="vKm">15 km</b></span>
+              <input type="range" id="inKm" min="2" max="80" step="1" value="15">
+            </label>
+          </div>
+        </div>
+
+        <div class="eco-panel" data-reveal="scale" style="--d:.2s">
+          <div class="gauge">
+            <svg viewBox="0 0 200 200" aria-hidden="true">
+              <circle class="g-bg" cx="100" cy="100" r="84"/>
+              <circle class="g-fg" id="gaugeArc" cx="100" cy="100" r="84"/>
+            </svg>
+            <div class="gauge-center">
+              <span>economia em 1 ano</span>
+              <b id="outAno">R$ 0</b>
+            </div>
+          </div>
+          <ul class="eco-rows">
+            <li><span>Recarga estimada / mês</span><b id="outRecarga">R$ 0</b></li>
+            <li><span>Economia / mês</span><b id="outMes" class="lime">R$ 0</b></li>
+            <li><span>Economia em 3 anos</span><b id="out3">R$ 0</b></li>
+          </ul>
+          <p class="tiny">*Estimativa usando cerca de R$ 0,03 por km rodado na recarga. O consumo real varia com o modelo, o peso, o relevo e a tarifa de energia.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ CLIENTES ============ -->
+    <section class="section clients" id="clientes">
+      <div class="container">
+        <header class="sec-head center">
+          <p class="kicker" data-reveal>// Família Movi-e</p>
+          <h2 class="h2" data-reveal style="--d:.1s">Quem já está <span class="hl">rodando no futuro</span>.</h2>
+          <p class="lead" data-reveal style="--d:.2s">Cada entrega é uma comemoração. Marque a <a href="https://www.instagram.com/moviedobrasil/" target="_blank" rel="noopener">@moviedobrasil</a> e apareça aqui.</p>
+        </header>
+
+        <div class="gallery">
+          <figure class="photo g1" data-reveal style="--d:.05s" data-label="Cliente 1"><img src="pecas/cliente-1.jpg" alt="Cliente Movi-e recebendo seu veículo elétrico" loading="lazy"></figure>
+          <figure class="photo g2" data-reveal style="--d:.12s" data-label="Cliente 2"><img src="pecas/cliente-2.jpg" alt="Cliente Movi-e na loja" loading="lazy"></figure>
+          <figure class="photo g3" data-reveal style="--d:.19s" data-label="Cliente 3"><img src="pecas/cliente-3.jpg" alt="Cliente Movi-e com sua scooter" loading="lazy"></figure>
+          <figure class="photo g4" data-reveal style="--d:.26s" data-label="Cliente 4"><img src="pecas/cliente-4.jpg" alt="Cliente Movi-e com sua bike elétrica" loading="lazy"></figure>
+          <figure class="photo g5" data-reveal style="--d:.33s" data-label="Cliente 5"><img src="pecas/cliente-5.jpg" alt="Cliente Movi-e com seu patinete" loading="lazy"></figure>
+          <figure class="photo g6" data-reveal style="--d:.40s" data-label="Cliente 6"><img src="pecas/cliente-6.jpg" alt="Entrega na loja Movi-e" loading="lazy"></figure>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ COMO FUNCIONA ============ -->
+    <section class="section steps">
+      <div class="container">
+        <header class="sec-head">
+          <p class="kicker" data-reveal>// Do primeiro oi à primeira volta</p>
+          <h2 class="h2" data-reveal style="--d:.1s">Simples <span class="hl">assim</span>.</h2>
+        </header>
+        <ol class="step-list">
+          <li data-reveal style="--d:.05s"><span>01</span><h3>Chame no WhatsApp</h3><p>Conte como é o seu trajeto e a gente indica os modelos certos.</p></li>
+          <li data-reveal style="--d:.15s"><span>02</span><h3>Teste na loja</h3><p>Venha ao Centro, experimente e compare com calma.</p></li>
+          <li data-reveal style="--d:.25s"><span>03</span><h3>Escolha a forma de pagar</h3><p>Veja as condições e feche do jeito que for melhor para você.</p></li>
+          <li data-reveal style="--d:.35s"><span>04</span><h3>Saia rodando</h3><p>Orientação de uso, carga e cuidados antes de você ir.</p></li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- ============ FAQ ============ -->
+    <section class="section faq" id="duvidas">
+      <div class="container faq-grid">
+        <header class="sec-head">
+          <p class="kicker" data-reveal>// Dúvidas frequentes</p>
+          <h2 class="h2" data-reveal style="--d:.1s">Perguntou, <span class="hl">respondemos</span>.</h2>
+          <p class="lead" data-reveal style="--d:.2s">Não achou sua dúvida? Mande no WhatsApp.</p>
+          <a href="#" class="btn btn-ghost magnetic" data-reveal style="--d:.3s" data-wa="Olá! Tenho uma dúvida sobre os elétricos.">Perguntar no WhatsApp</a>
+        </header>
+
+        <div class="acc">
+          <details data-reveal style="--d:.05s">
+            <summary>Preciso de CNH para andar?</summary>
+            <p>Depende do modelo. Pela Resolução CONTRAN nº 996/2023, os <b>autopropelidos</b> (até 32 km/h e até 1.000 W) não exigem habilitação nem placa. Os <b>ciclomotores</b> (até 50 km/h) exigem ACC ou CNH categoria A, além de registro e emplacamento. Na loja mostramos a categoria de cada modelo.</p>
+          </details>
+          <details data-reveal style="--d:.1s">
+            <summary>Quanto custa para carregar?</summary>
+            <p>Bem pouco: o carregamento é feito em tomada comum, e o custo por quilômetro é uma fração do gasto com gasolina ou passagem. Faça a simulação na calculadora acima.</p>
+          </details>
+          <details data-reveal style="--d:.15s">
+            <summary>Quantos quilômetros rodo com uma carga?</summary>
+            <p>Varia com o modelo, a bateria, o peso e o relevo. Cada produto tem a autonomia na ficha. Conte seu trajeto e indicamos o ideal.</p>
+          </details>
+          <details data-reveal style="--d:.2s">
+            <summary>Posso testar antes de comprar?</summary>
+            <p>Pode e deve. Venha à loja na Av. Régis Pachêco, 609, Centro, e experimente.</p>
+          </details>
+          <details data-reveal style="--d:.25s">
+            <summary>Como funcionam pagamento e garantia?</summary>
+            <p>Temos condições de pagamento facilitadas e garantia nos produtos. Consulte os detalhes de cada modelo pelo WhatsApp ou na loja.</p>
+          </details>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ VISITE ============ -->
+    <section class="section visit" id="visite">
+      <div class="container visit-grid">
+        <div class="visit-card" data-reveal="left">
+          <p class="kicker">// Visite a loja</p>
+          <h2 class="h2">Venha <span class="hl">testar</span>.</h2>
+          <ul class="info">
+            <li><svg viewBox="0 0 24 24"><use href="#i-pin"/></svg><div><b>Endereço</b><span>Av. Régis Pachêco, 609, Centro<br>Vitória da Conquista · BA · 45000-755</span></div></li>
+            <li><svg viewBox="0 0 24 24"><use href="#i-clock"/></svg><div><b>Horário</b><span>Seg a sex: 8h às 18h · Sáb: 8h às 12h</span><!-- CONFIRMAR horário com o cliente --></div></li>
+            <li><svg viewBox="0 0 24 24"><use href="#i-wa"/></svg><div><b>WhatsApp</b><span>(77) 98114-3154</span></div></li>
+            <li><svg viewBox="0 0 24 24"><use href="#i-ig"/></svg><div><b>Instagram</b><span><a href="https://www.instagram.com/moviedobrasil/" target="_blank" rel="noopener">@moviedobrasil</a></span></div></li>
+          </ul>
+          <div class="visit-ctas">
+            <a class="btn btn-lime magnetic" href="https://maps.app.goo.gl/MZMnCHwqiDXCd3GE8" target="_blank" rel="noopener">Como chegar <span class="arrow">→</span></a>
+            <a class="btn btn-ghost magnetic" href="#" data-wa="Olá! Quero visitar a loja da Movi-e.">Falar agora</a>
+          </div>
+        </div>
+        <div class="map" data-reveal="right">
+          <iframe title="Mapa da loja Movi-e do Brasil" loading="lazy" referrerpolicy="no-referrer-when-downgrade"
+            src="https://www.google.com/maps?q=Av.+R%C3%A9gis+Pach%C3%AAco,+609+-+Centro,+Vit%C3%B3ria+da+Conquista+-+BA&z=16&output=embed"></iframe>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ CTA FINAL ============ -->
+    <section class="cta-final">
+      <div class="container">
+        <h2 data-reveal>Bora para o <span class="hl">futuro</span>?</h2>
+        <p data-reveal style="--d:.1s">Fale com a gente e descubra o elétrico ideal para o seu dia a dia.</p>
+        <a href="#" class="btn btn-lime btn-xl magnetic" data-reveal style="--d:.2s" data-wa="Olá! Quero meu elétrico. Pode me ajudar?">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><use href="#i-wa"/></svg> Quero o meu elétrico
+        </a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-row">
+      <a href="#inicio" class="brand"><span class="brand-mark" data-logo></span><span class="brand-name"><span>MOVI<b>-E</b></span><small>do Brasil</small></span></a>
+      <p>Bikes, scooters e patinetes elétricos · Vitória da Conquista · BA</p>
+      <p class="muted">© <span id="year"></span> Movi-e do Brasil</p>
+    </div>
+    <p class="container credit">Site desenvolvido pela <b>Viskater Agência</b></p>
+  </footer>
+
+  <dialog class="ficha" id="ficha" aria-label="Ficha técnica">
+    <button class="ficha-x" type="button" data-fechar aria-label="Fechar">×</button>
+    <img id="fichaImg" alt="">
+  </dialog>
+
+  <a href="#" class="wa-float" data-wa="Olá! Vim pelo site da Movi-e." aria-label="Falar no WhatsApp">
+    <svg viewBox="0 0 24 24"><use href="#i-wa"/></svg>
+  </a>
+
+  <!-- ============ ÍCONES E VEÍCULOS (SVG) ============ -->
+  <svg width="0" height="0" style="position:absolute" aria-hidden="true">
+    <defs>
+      <linearGradient id="gLime" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#d4ff5a"/><stop offset="1" stop-color="#7ddc00"/></linearGradient>
+    </defs>
+    <symbol id="i-wa" viewBox="0 0 24 24"><path fill="currentColor" d="M12.04 2a9.9 9.9 0 0 0-8.5 15l-1.4 5.1 5.24-1.37A9.9 9.9 0 1 0 12.04 2Zm0 18.1a8.2 8.2 0 0 1-4.18-1.15l-.3-.18-3.1.82.83-3.03-.2-.31a8.22 8.22 0 1 1 6.95 3.85Zm4.5-6.15c-.25-.12-1.46-.72-1.69-.8-.23-.09-.39-.13-.56.12-.16.25-.64.8-.78.97-.15.16-.29.18-.54.06-.25-.12-1.04-.38-1.98-1.22-.73-.65-1.23-1.46-1.37-1.7-.14-.25-.02-.38.11-.5.11-.11.25-.29.37-.43.12-.15.16-.25.25-.41.08-.17.04-.31-.02-.44-.06-.12-.56-1.34-.76-1.84-.2-.48-.4-.41-.56-.42h-.48a.92.92 0 0 0-.66.31c-.23.25-.87.85-.87 2.07 0 1.22.89 2.4 1.01 2.57.13.16 1.75 2.67 4.24 3.74.59.26 1.05.41 1.41.52.6.19 1.13.16 1.56.1.48-.07 1.46-.6 1.67-1.18.2-.58.2-1.07.14-1.18-.06-.1-.22-.16-.47-.28Z"/></symbol>
+    <symbol id="i-key" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" d="M13 2 4 14h7l-1 8 9-12h-7l1-8Z"/></symbol>
+    <symbol id="i-tool" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" d="M14.7 6.3a4 4 0 0 0-5.4 5.4L3 18l3 3 6.3-6.3a4 4 0 0 0 5.4-5.4l-2.5 2.5-2.4-.6-.6-2.4 2.5-2.5Z"/></symbol>
+    <symbol id="i-card" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><rect x="2.5" y="5" width="19" height="14" rx="2.5"/><path d="M2.5 10h19M6.5 15h4"/></g></symbol>
+    <symbol id="i-shield" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" d="M12 2.5 4 5.5v6c0 5 3.4 8.6 8 10 4.6-1.4 8-5 8-10v-6l-8-3Zm-3.5 9.5 2.5 2.5 4.5-5"/></symbol>
+    <symbol id="i-pin" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.8"><path d="M12 21s-7-6.3-7-11.5a7 7 0 0 1 14 0C19 14.7 12 21 12 21Z"/><circle cx="12" cy="9.5" r="2.5"/></g></symbol>
+    <symbol id="i-clock" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></g></symbol>
+    <symbol id="i-ig" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.8"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.3" cy="6.7" r="1" fill="currentColor"/></g></symbol>
+
+    <!-- bike elétrica -->
+    <symbol id="v-bike" viewBox="0 0 240 160">
+      <g fill="none" stroke="url(#gLime)" stroke-width="5" stroke-linecap="round" stroke-linejoin="round">
+        <circle cx="58" cy="108" r="36"/><circle cx="182" cy="108" r="36"/>
+        <circle cx="58" cy="108" r="6"/><circle cx="182" cy="108" r="6"/>
+        <path d="M58 108 100 108 146 56 92 56 58 108"/>
+        <path d="M100 108 84 44M72 44h26"/>
+        <path d="M146 56 182 108M140 40l6 16M132 36h20"/>
+      </g>
+      <rect x="104" y="64" width="34" height="14" rx="4" transform="rotate(-48 121 71)" fill="#c6ff3d"/>
+      <path d="M118 66l-5 8h5l-3 7 8-10h-5l3-5Z" fill="#050607" transform="rotate(-48 121 71) translate(1 -2)"/>
+    </symbol>
+
+    <!-- scooter elétrica -->
+    <symbol id="v-scooter" viewBox="0 0 240 160">
+      <g fill="none" stroke="url(#gLime)" stroke-width="5" stroke-linecap="round" stroke-linejoin="round">
+        <circle cx="54" cy="118" r="26"/><circle cx="190" cy="118" r="26"/>
+        <circle cx="54" cy="118" r="6"/><circle cx="190" cy="118" r="6"/>
+        <path d="M26 104C26 88 38 80 56 80h54c8 0 10 6 10 12v10h40"/>
+        <path d="M54 118 78 102"/>
+        <path d="M160 102 174 44"/>
+        <path d="M174 50 190 118"/>
+        <path d="M160 38h30"/>
+      </g>
+      <rect x="54" y="66" width="60" height="11" rx="5.5" fill="#c6ff3d"/>
+      <circle cx="181" cy="58" r="5" fill="#c6ff3d"/>
+      <path d="M96 86l-6 10h6l-3 8 9-12h-6l3-6z" fill="#c6ff3d"/>
+    </symbol>
+
+    <!-- patinete elétrico -->
+    <symbol id="v-kick" viewBox="0 0 240 160">
+      <g fill="none" stroke="url(#gLime)" stroke-width="5" stroke-linecap="round" stroke-linejoin="round">
+        <circle cx="52" cy="124" r="20"/><circle cx="184" cy="124" r="20"/>
+        <circle cx="52" cy="124" r="5"/><circle cx="184" cy="124" r="5"/>
+        <path d="M52 124 70 110h96l18 14"/>
+        <path d="M166 110 176 22M160 22h34"/>
+      </g>
+      <rect x="82" y="100" width="70" height="9" rx="3" fill="#c6ff3d"/>
+      <circle cx="176" cy="40" r="4" fill="#c6ff3d"/>
+    </symbol>
+  </svg>
+
+  <script src="script.js"></script>
+</body>
+</html>
